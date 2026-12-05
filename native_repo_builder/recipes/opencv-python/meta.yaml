@@ -1,0 +1,33 @@
+package:
+  name: opencv-python
+  version: "4.8.1.78"
+
+source:
+  pypi: opencv-python
+
+build:
+  python: "3.11"
+  abi:
+    - arm64-v8a
+    - x86_64
+  android_api: 24
+  cmake_args:
+    - "-DBUILD_LIST=core,imgproc,imgcodecs"
+    - "-DBUILD_TESTS=OFF"
+    - "-DBUILD_PERF_TESTS=OFF"
+    - "-DBUILD_EXAMPLES=OFF"
+    - "-DWITH_IPP=OFF"
+    - "-DWITH_QT=OFF"
+    - "-DWITH_GTK=OFF"
+    - "-DWITH_CUDA=OFF"
+
+requirements:
+  build:
+    - cmake >= 3.22
+    - ninja
+  host:
+    - numpy 1.26.2
+    - chaquopy-libcxx
+  run:
+    - numpy >= 1.26.2
+    - chaquopy-libcxx

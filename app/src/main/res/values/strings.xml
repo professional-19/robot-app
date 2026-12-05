@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Bot Factory</string>
+    <string name="app_subtitle">استوديو صناعة وتشغيل روبوتات Python محلياً</string>
+    <string name="nav_dashboard">لوحة التحكم</string>
+    <string name="nav_templates">القوالب</string>
+    <string name="nav_libraries">المكتبات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_create_bot">إنشاء روبوت</string>
+    <string name="action_import_zip">استيراد ZIP</string>
+    <string name="action_run">تشغيل</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_restart">إعادة تشغيل</string>
+    <string name="action_edit_code">تعديل الأكواد</string>
+    <string name="action_save">حفظ</string>
+    <string name="stat_total_bots">إجمالي الروبوتات</string>
+    <string name="stat_running_bots">الروبوتات النشطة</string>
+    <string name="stat_stopped_bots">المتوقفة</string>
+    <string name="section_recent_bots">آخر الروبوتات المستخدمة</string>
+    <string name="section_all_bots">جميع الروبوتات</string>
+    <string name="empty_bots_title">لا توجد روبوتات بعد</string>
+    <string name="empty_bots_desc">أنشئ روبوتاً جديداً من الصفر أو اختر أحد القوالب الجاهزة للبدء فوراً.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0E0B10</color>
+    <color name="obsidian_surface">#FF18131D</color>
+    <color name="ember_primary">#FFFF6B35</color>
+    <color name="mint_secondary">#FF2CEAA3</color>
+    <color name="orchid_tertiary">#FFC084FC</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

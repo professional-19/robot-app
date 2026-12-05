@@ -1,0 +1,32 @@
+package:
+  name: scipy
+  version: "1.11.4"
+
+source:
+  pypi: scipy
+
+build:
+  python: "3.11"
+  abi:
+    - arm64-v8a
+    - x86_64
+  android_api: 24
+  meson_cross_file: "android-aarch64-gfortran.ini"
+  notes: "Requires Android NDK + GCC/gfortran cross-toolchain for Fortran sources (LAPACK/ARPACK/MINPACK)"
+
+requirements:
+  build:
+    - meson >= 1.1
+    - ninja
+    - cython >= 0.29.35
+    - aarch64-linux-android-gfortran
+  host:
+    - numpy 1.26.2
+    - chaquopy-openblas
+    - chaquopy-libgfortran
+    - chaquopy-libcxx
+  run:
+    - numpy >= 1.26.2
+    - chaquopy-openblas
+    - chaquopy-libgfortran
+    - chaquopy-libcxx

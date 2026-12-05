@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "python_version": "3.11",
+  "chaquopy_version": "17.2.0",
+  "supported_abis": [
+    "arm64-v8a",
+    "x86_64"
+  ],
+  "packages": {
+    "python-dateutil": {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "summary": "Pure-Python dependency (python-dateutil)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import dateutil",
+      "artifacts": {
+        "any": {
+          "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+          "asset_path": "native_repo/wheels/python_dateutil-4.0.0-py3-none-any.whl",
+          "sha256": "8e35ea01c6a7fa85fc5718b1602a3d3b77aafe7142c0b34e3133a9b23f4e06aa",
+          "size_bytes": 92853,
+          "file_count": 26,
+          "so_count": 0
+        }
+      }
+    },
+    "pytz": {
+      "name": "pytz",
+      "version": "2026.6",
+      "summary": "Pure-Python dependency (pytz)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import pytz",
+      "artifacts": {
+        "any": {
+          "filename": "pytz-2026.6-py2.py3-none-any.whl",
+          "asset_path": "native_repo/wheels/pytz-2026.6-py2.py3-none-any.whl",
+          "sha256": "2edd5af15d918f5da3737dc425c52454c75dd285a1785d761a8bfdef6e8cb8c3",
+          "size_bytes": 506321,
+          "file_count": 616,
+          "so_count": 0
+        }
+      }
+    },
+    "tzdata": {
+      "name": "tzdata",
+      "version": "2026.6",
+      "summary": "Pure-Python dependency (tzdata)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import tzdata",
+      "artifacts": {
+        "any": {
+          "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+          "asset_path": "native_repo/wheels/tzdata-2026.6-py2.py3-none-any.whl",
+          "sha256": "375d4739888d7764af7cd3ed95901d4cdde8336516564cd6e7875ec8cbb42f75",
+          "size_bytes": 348210,
+          "file_count": 633,
+          "so_count": 0
+        }
+      }
+    },
+    "six": {
+      "name": "six",
+      "version": "1.17.0",
+      "summary": "Pure-Python dependency (six)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import six",
+      "artifacts": {
+        "any": {
+          "filename": "six-1.17.0-py2.py3-none-any.whl",
+          "asset_path": "native_repo/wheels/six-1.17.0-py2.py3-none-any.whl",
+          "sha256": "8097f41b3246c2aa5866ea39a6f2d60e9af05ff5292c9c8151528309e004456f",
+          "size_bytes": 11050,
+          "file_count": 6,
+          "so_count": 0
+        }
+      }
+    },
+    "cycler": {
+      "name": "cycler",
+      "version": "0.12.1",
+      "summary": "Pure-Python dependency (cycler)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import cycler",
+      "artifacts": {
+        "any": {
+          "filename": "cycler-0.12.1-py3-none-any.whl",
+          "asset_path": "native_repo/wheels/cycler-0.12.1-py3-none-any.whl",
+          "sha256": "aa7841b7fd4874e03a23c219f802959940f87ed9939d39922a9b5228d0e71ebc",
+          "size_bytes": 8321,
+          "file_count": 7,
+          "so_count": 0
+        }
+      }
+    },
+    "fonttools": {
+      "name": "fonttools",
+      "version": "4.69.1",
+      "summary": "Pure-Python dependency (fonttools)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import fontTools",
+      "artifacts": {
+        "any": {
+          "filename": "fonttools-4.69.1-py3-none-any.whl",
+          "asset_path": "native_repo/wheels/fonttools-4.69.1-py3-none-any.whl",
+          "sha256": "5f2a8a6ed52e03b5937a81e668d77e22edef6f79552fa4de1348b06e9c0c656a",
+          "size_bytes": 1301769,
+          "file_count": 370,
+          "so_count": 0
+        }
+      }
+    },
+    "pyparsing": {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "summary": "Pure-Python dependency (pyparsing)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import pyparsing",
+      "artifacts": {
+        "any": {
+          "filename": "pyparsing-3.3.3-py3-none-any.whl",
+          "asset_path": "native_repo/wheels/pyparsing-3.3.3-py3-none-any.whl",
+          "sha256": "84ffd904308687eb2ad996552551d1d6dca008fea56ed9ca2ebb35c0b98bed82",
+          "size_bytes": 126420,
+          "file_count": 23,
+          "so_count": 0
+        }
+      }
+    },
+    "packaging": {
+      "name": "packaging",
+      "version": "26.4",
+      "summary": "Pure-Python dependency (packaging)",
+      "is_native": false,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "import packaging",
+      "artifacts": {
+        "any": {
+          "filename": "packaging-26.4-py3-none-any.whl",
+          "asset_path": "native_repo/wheels/packaging-26.4-py3-none-any.whl",
+          "sha256": "a3d212da67904821859ad859f89585631b75b8e8c9647a74168ae5c69d11171d",
+          "size_bytes": 140049,
+          "file_count": 29,
+          "so_count": 0
+        }
+      }
+    },
+    "chaquopy-libcxx": {
+      "name": "chaquopy-libcxx",
+      "version": "180000",
+      "summary": "LLVM libc++_shared C++ runtime library for Android ABI",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 24,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libcxx-180000-0-py3-none-android_24_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libcxx-180000-0-py3-none-android_24_arm64_v8a.whl",
+          "sha256": "4f7614c00ecbfd5470d97fc13b4eb42f82da80709c5f1cbd54011d4e2b411f25",
+          "size_bytes": 413239,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_libcxx-180000-0-py3-none-android_24_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libcxx-180000-0-py3-none-android_24_x86_64.whl",
+          "sha256": "dfc0876115997c85d82b6edeab5d38bba9358f6e70d30bcfa063e7fc0e6b84bf",
+          "size_bytes": 422724,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-libgfortran": {
+      "name": "chaquopy-libgfortran",
+      "version": "4.9",
+      "summary": "GNU Fortran runtime library (libgfortran.so.3) required by OpenBLAS",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libgfortran-4.9-0-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libgfortran-4.9-0-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "f72a340395c19a969d014b128d6223279e70d00c7a6d7dd49bb943b8aa2bde0a",
+          "size_bytes": 495679,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_libgfortran-4.9-0-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libgfortran-4.9-0-py3-none-android_21_x86_64.whl",
+          "sha256": "42f6f16b6b9301216ab5d1321fb06c29900fc1ff6e867d47f0841799422a5b99",
+          "size_bytes": 541094,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-openblas": {
+      "name": "chaquopy-openblas",
+      "version": "0.2.20",
+      "summary": "Optimized BLAS/LAPACK native library for Android (libopenblas.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [
+        "chaquopy-libgfortran"
+      ],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_openblas-0.2.20-5-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_openblas-0.2.20-5-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "e7c7f8f39718e880b1781f8718363fee12aaf3d2f1dee9e2204859783340c793",
+          "size_bytes": 4255588,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_openblas-0.2.20-5-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_openblas-0.2.20-5-py3-none-android_21_x86_64.whl",
+          "sha256": "a7c8de94c30113e81bd65056c98291ed206eb781267759045ff722ede1dfe1e7",
+          "size_bytes": 5238381,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-libjpeg": {
+      "name": "chaquopy-libjpeg",
+      "version": "1.5.3",
+      "summary": "JPEG native codec library for Pillow (libjpeg_chaquopy.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libjpeg-1.5.3-1-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libjpeg-1.5.3-1-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "6001d266a5b23f02685656e85d61b8aa9e27b4f55a9809524b9754dcf3451648",
+          "size_bytes": 151368,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_libjpeg-1.5.3-1-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libjpeg-1.5.3-1-py3-none-android_21_x86_64.whl",
+          "sha256": "ca64a32afa2e07a4e401bfd52f04ce553bfb8b2da2ecf35a0ddda81a039ef80a",
+          "size_bytes": 122603,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-freetype": {
+      "name": "chaquopy-freetype",
+      "version": "2.9.1",
+      "summary": "FreeType font rendering native library (libfreetype.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_freetype-2.9.1-2-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_freetype-2.9.1-2-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "b93f7d571d1ba6210280633e1bad26d22abba6968457c6fd3c5b0f1d0cc3f013",
+          "size_bytes": 316624,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_freetype-2.9.1-2-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_freetype-2.9.1-2-py3-none-android_21_x86_64.whl",
+          "sha256": "8f32097f0777d8c101cc469d8b86d728f1e3da0c6b63fc8a3f318749e50c0b7d",
+          "size_bytes": 350579,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-libpng": {
+      "name": "chaquopy-libpng",
+      "version": "1.6.34",
+      "summary": "PNG native codec library (libpng16.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libpng-1.6.34-1-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libpng-1.6.34-1-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "06e2a1bc7de01b4094924d55f37ea812729291ddb6229273f73aaecaf15e13c1",
+          "size_bytes": 126530,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_libpng-1.6.34-1-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libpng-1.6.34-1-py3-none-android_21_x86_64.whl",
+          "sha256": "be22d013a1c02055591c103e8cba7bcc56c42a9c88ae7c6d1d3048ba302f24e7",
+          "size_bytes": 109777,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-libxml2": {
+      "name": "chaquopy-libxml2",
+      "version": "2.9.8",
+      "summary": "XML C parser library (libxml2.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libxml2-2.9.8-2-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libxml2-2.9.8-2-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "9b8999560d852555fed9805cde060317239e5e66f2b1834d86568500a0a36124",
+          "size_bytes": 669632,
+          "file_count": 5,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "chaquopy_libxml2-2.9.8-2-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libxml2-2.9.8-2-py3-none-android_21_x86_64.whl",
+          "sha256": "5b95d5cabb5cb92e7ead9ddc1c7f2c8b28b348ca42eac51bdf4d7c84dcf4c10f",
+          "size_bytes": 697990,
+          "file_count": 5,
+          "so_count": 1
+        }
+      }
+    },
+    "chaquopy-libxslt": {
+      "name": "chaquopy-libxslt",
+      "version": "1.1.32",
+      "summary": "XSLT C transformation library (libxslt.so, libexslt.so)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 21,
+      "dependencies": [
+        "chaquopy-libxml2"
+      ],
+      "import_check": "",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "chaquopy_libxslt-1.1.32-2-py3-none-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libxslt-1.1.32-2-py3-none-android_21_arm64_v8a.whl",
+          "sha256": "2fd7e4c9e9fe660b31ac553bf168726e9edccc7d466d5b32fae7729ff661bb0d",
+          "size_bytes": 141463,
+          "file_count": 6,
+          "so_count": 2
+        },
+        "x86_64": {
+          "filename": "chaquopy_libxslt-1.1.32-2-py3-none-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/chaquopy_libxslt-1.1.32-2-py3-none-android_21_x86_64.whl",
+          "sha256": "4406af1114c45000683cfe57a43ec30707f0988396b0740abc2c62fc83cfd69e",
+          "size_bytes": 149649,
+          "file_count": 6,
+          "so_count": 2
+        }
+      }
+    },
+    "numpy": {
+      "name": "numpy",
+      "version": "1.26.2",
+      "summary": "المصفوفات متعددة الأبعاد والحوسبة العلمية السريعة بلغة C/Fortran",
+      "is_native": true,
+      "is_support_lib": false,
+      "min_api": 21,
+      "dependencies": [
+        "chaquopy-libcxx",
+        "chaquopy-libgfortran",
+        "chaquopy-openblas"
+      ],
+      "import_check": "import numpy as np; arr = np.array([1, 2, 3]); assert int(arr.sum()) == 6",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "numpy-1.26.2-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/numpy-1.26.2-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "sha256": "0a08d4029dcf1840d76cb7021949e0816b2bb969d1f7a9962e156390006d715d",
+          "size_bytes": 3384476,
+          "file_count": 434,
+          "so_count": 19
+        },
+        "x86_64": {
+          "filename": "numpy-1.26.2-0-cp311-cp311-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/numpy-1.26.2-0-cp311-cp311-android_21_x86_64.whl",
+          "sha256": "68877e632bfe383e6b3a07748c28203f9d19b5bec1e3ab4a260f6e2772a5ae66",
+          "size_bytes": 4880014,
+          "file_count": 434,
+          "so_count": 19
+        }
+      }
+    },
+    "pillow": {
+      "name": "Pillow",
+      "version": "11.0.0",
+      "summary": "معالجة وتحرير الصور وتغيير الأبعاد والفلاتر (PIL) عبر libjpeg وfreetype",
+      "is_native": true,
+      "is_support_lib": false,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libjpeg",
+        "chaquopy-freetype",
+        "chaquopy-libpng"
+      ],
+      "import_check": "from PIL import Image; img = Image.new('RGB', (16, 16), 'red'); assert img.size == (16, 16)",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "pillow-11.0.0-0-cp311-cp311-android_24_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/pillow-11.0.0-0-cp311-cp311-android_24_arm64_v8a.whl",
+          "sha256": "3c7a493951c49c34115a3130af2db5874658428ca4e24f20abf1ae7e429f6f4e",
+          "size_bytes": 582690,
+          "file_count": 114,
+          "so_count": 5
+        },
+        "x86_64": {
+          "filename": "pillow-11.0.0-0-cp311-cp311-android_24_x86_64.whl",
+          "asset_path": "native_repo/wheels/pillow-11.0.0-0-cp311-cp311-android_24_x86_64.whl",
+          "sha256": "a22c1ac63c5097e37e31bc7c56abbb6dfe5cef47cd63ddca15e2109dd46f6ad4",
+          "size_bytes": 603159,
+          "file_count": 114,
+          "so_count": 5
+        }
+      }
+    },
+    "pandas": {
+      "name": "pandas",
+      "version": "2.1.3",
+      "summary": "تحليل الجداول والبيانات وقراءة ملفات CSV/JSON بكفاءة عالية",
+      "is_native": true,
+      "is_support_lib": false,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libcxx",
+        "numpy",
+        "python-dateutil",
+        "pytz",
+        "tzdata",
+        "six"
+      ],
+      "import_check": "import pandas as pd; df = pd.DataFrame({'a': [1, 2]}); assert len(df) == 2",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "pandas-2.1.3-1-cp311-cp311-android_24_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/pandas-2.1.3-1-cp311-cp311-android_24_arm64_v8a.whl",
+          "sha256": "6c61424c2c2478658502f66b315b93686105e92028eb863be59bd9087045f0d4",
+          "size_bytes": 8623712,
+          "file_count": 483,
+          "so_count": 44
+        },
+        "x86_64": {
+          "filename": "pandas-2.1.3-1-cp311-cp311-android_24_x86_64.whl",
+          "asset_path": "native_repo/wheels/pandas-2.1.3-1-cp311-cp311-android_24_x86_64.whl",
+          "sha256": "7ceaafeff22024ec4b7b0a24496b315ccdc87a9d7a1586fbe79b945325343345",
+          "size_bytes": 9302255,
+          "file_count": 483,
+          "so_count": 44
+        }
+      }
+    },
+    "lxml": {
+      "name": "lxml",
+      "version": "5.3.0",
+      "summary": "محلل XML و HTML فائق السرعة يعتمد على libxml2 و libxslt",
+      "is_native": true,
+      "is_support_lib": false,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libxml2",
+        "chaquopy-libxslt"
+      ],
+      "import_check": "from lxml import etree; root = etree.fromstring('<bot ok=\"1\"/>'); assert root.get('ok') == '1'",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "lxml-5.3.0-0-cp311-cp311-android_24_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/lxml-5.3.0-0-cp311-cp311-android_24_arm64_v8a.whl",
+          "sha256": "3c5dcca572e59514e1cc9f00982c264445684fb31b4c1af00b9bfb849dba080d",
+          "size_bytes": 1420163,
+          "file_count": 95,
+          "so_count": 6
+        },
+        "x86_64": {
+          "filename": "lxml-5.3.0-0-cp311-cp311-android_24_x86_64.whl",
+          "asset_path": "native_repo/wheels/lxml-5.3.0-0-cp311-cp311-android_24_x86_64.whl",
+          "sha256": "f528d866aecac4b0c5654679d101e24dd57b966a46ded810b1c079da88a62e64",
+          "size_bytes": 1489222,
+          "file_count": 95,
+          "so_count": 6
+        }
+      }
+    },
+    "kiwisolver": {
+      "name": "kiwisolver",
+      "version": "1.4.5",
+      "summary": "محرك حل القيود C++ السريع (مطلوب لمكتبة Matplotlib)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libcxx"
+      ],
+      "import_check": "import kiwisolver",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "kiwisolver-1.4.5-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/kiwisolver-1.4.5-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "sha256": "db2d109d9a6691464ba985f1740fae5cfc5e7f55ba3a43e70b6d528e98d660a8",
+          "size_bytes": 70714,
+          "file_count": 10,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "kiwisolver-1.4.5-0-cp311-cp311-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/kiwisolver-1.4.5-0-cp311-cp311-android_21_x86_64.whl",
+          "sha256": "ca4b9223a8ede245b2417ee016b05c1e4c5e7d9ac01be64f8e86e9a3e58264c3",
+          "size_bytes": 75754,
+          "file_count": 10,
+          "so_count": 1
+        }
+      }
+    },
+    "contourpy": {
+      "name": "contourpy",
+      "version": "1.0.5",
+      "summary": "حساب خطوط الكنتور C++ السريع (مطلوب لمكتبة Matplotlib)",
+      "is_native": true,
+      "is_support_lib": true,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libcxx",
+        "numpy"
+      ],
+      "import_check": "import contourpy",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "contourpy-1.0.5-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/contourpy-1.0.5-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "sha256": "67ff4b57ea53a1cccc88b16324ebc643febbf080f8a9aa612b97e9a2ac9e0a22",
+          "size_bytes": 212736,
+          "file_count": 16,
+          "so_count": 1
+        },
+        "x86_64": {
+          "filename": "contourpy-1.0.5-0-cp311-cp311-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/contourpy-1.0.5-0-cp311-cp311-android_21_x86_64.whl",
+          "sha256": "875881016a29d2a10fc17ccac0fe1ed8bb3849b0b766739e88c2ed358e89a639",
+          "size_bytes": 236316,
+          "file_count": 16,
+          "so_count": 1
+        }
+      }
+    },
+    "matplotlib": {
+      "name": "matplotlib",
+      "version": "3.6.0",
+      "summary": "رسم المخططات البيانية والرسوم العلمية وتصديرها بصيغ PNG/SVG عبر Agg",
+      "is_native": true,
+      "is_support_lib": false,
+      "min_api": 24,
+      "dependencies": [
+        "chaquopy-libcxx",
+        "numpy",
+        "Pillow",
+        "kiwisolver",
+        "contourpy",
+        "cycler",
+        "fonttools",
+        "pyparsing",
+        "packaging",
+        "python-dateutil"
+      ],
+      "import_check": "import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; fig, ax = plt.subplots(); ax.plot([1, 2], [3, 4])",
+      "artifacts": {
+        "arm64-v8a": {
+          "filename": "matplotlib-3.6.0-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "asset_path": "native_repo/wheels/matplotlib-3.6.0-0-cp311-cp311-android_21_arm64_v8a.whl",
+          "sha256": "e7eb2efa1057cf0b3491227a0c2554677a406ebaf766e1d7f09f6aa015a7870f",
+          "size_bytes": 6512505,
+          "file_count": 407,
+          "so_count": 9
+        },
+        "x86_64": {
+          "filename": "matplotlib-3.6.0-0-cp311-cp311-android_21_x86_64.whl",
+          "asset_path": "native_repo/wheels/matplotlib-3.6.0-0-cp311-cp311-android_21_x86_64.whl",
+          "sha256": "b90041c1f48a8a170aa720b96bebbc6bddf4ed9b03cd121509206df62fa68cc4",
+          "size_bytes": 6595486,
+          "file_count": 407,
+          "so_count": 9
+        }
+      }
+    }
+  },
+  "unavailable_packages": {
+    "opencv-python": {
+      "display_name": "opencv-python",
+      "latest_known_chaquopy": "4.5.1.48 (cp310 only)",
+      "reason": "يتوفر في مستودع Chaquopy الرسمي حتى Python 3.10 (cp310) فقط ولا تتوفر حزمة cp311 جاهزة لـ Python 3.11. لا يمكن استخدام حزم Linux/Windows لأن ABI وBionic libc مختلفان.",
+      "build_recipe": "native_repo_builder/recipes/opencv-python/meta.yaml",
+      "alternative": "استخدم Pillow لمعالجة الصور أو CameraX/Bitmap في أندرويد، أو ابنِ عجلة cp311 عبر NDK باستخدام native_repo_builder/ndk_build_wheel.sh."
+    },
+    "scipy": {
+      "display_name": "scipy",
+      "latest_known_chaquopy": "1.8.1 (cp310 only)",
+      "reason": "يتطلب SciPy مترجم Fortran متقاطع (aarch64-linux-android-gfortran) وAndroid NDK مع OpenBLAS، ومستودع Chaquopy يوفره حتى Python 3.10 (cp310) فقط ولا تتوفر حزمة cp311 جاهزة.",
+      "build_recipe": "native_repo_builder/recipes/scipy/meta.yaml",
+      "alternative": "استخدم NumPy للجبر الخطي والمصفوفات أو ابنِ الحزمة خارجياً باستخدام Docker + Android NDK ثم أضف ملف .whl عبر --add-local-wheel."
+    },
+    "scikit-learn": {
+      "display_name": "scikit-learn",
+      "latest_known_chaquopy": "1.3.2 (cp310 only)",
+      "reason": "تعتمد scikit-learn على إضافات Cython/C++ ومكتبة SciPy غير المتوفرة كحزمة cp311 جاهزة في Chaquopy. تتطلب بناء SciPy وscikit-learn خارجياً عبر Android NDK + gfortran.",
+      "build_recipe": "native_repo_builder/recipes/scikit-learn/meta.yaml",
+      "alternative": "استخدم NumPy + Pandas للتحليل الرقمي أو ابنِ SciPy ثم scikit-learn عبر native_repo_builder/ndk_build_wheel.sh."
+    }
+  }
+}

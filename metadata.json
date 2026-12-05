@@ -1,0 +1,6 @@
+{
+  "name": "Bot Factory",
+  "description": "بيئة متكاملة لصناعة وإدارة وتشغيل روبوتات Python محلياً على أندرويد مع محرر أكواد وطرفية حقيقية وإدارة مكتبات وقوالب جاهزة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
