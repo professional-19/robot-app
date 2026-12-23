@@ -78,8 +78,9 @@ android {
 chaquopy {
   defaultConfig {
     version = "3.11"
-    if (file("/usr/bin/python3").exists()) {
-      buildPython("/usr/bin/python3")
+    val configuredBuildPython = System.getenv("BUILD_PYTHON")
+    if (!configuredBuildPython.isNullOrBlank()) {
+      buildPython(configuredBuildPython)
     }
     pip {
       // markupsafe includes a small C speedup module needed by Jinja2/Flask on Android;
