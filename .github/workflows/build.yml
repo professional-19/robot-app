@@ -27,11 +27,56 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Resolve Python 3.11 for Chaquopy
+        run: |
+          PYTHON_BIN="$(command -v python3.11 || command -v python3)"
+          echo "Using Python: $PYTHON_BIN ($($PYTHON_BIN --version))"
+          echo "BUILD_PYTHON=$PYTHON_BIN" >> "$GITHUB_ENV"
+
+      - name: Ensure Android SDK 36.1 is installed
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          if [ -x "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+            if [ ! -d "$SDK_ROOT/platforms/android-36.1" ]; then
+              "$SDKMANAGER" "platforms;android-36.1" "build-tools;36.0.0"
+            fi
+          fi
+
+      - name: Generate debug.keystore if missing
+        run: |
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
       - name: Make gradlew executable
         run: chmod +x gradlew
 
       - name: Build Debug APK with Chaquopy
         run: ./gradlew assembleDebug --stacktrace
+
+      - name: Verify Chaquopy Python 3.11 is packaged in APK
+        run: |
+          APK="app/build/outputs/apk/debug/app-debug.apk"
+          test -f "$APK"
+          echo "=== APK size ==="
+          ls -lh "$APK"
+          echo "=== Native Python libs ==="
+          unzip -l "$APK" | grep -E "libpython3\.11|libchaquopy"
+          echo "=== Chaquopy assets ==="
+          unzip -l "$APK" | grep -E "assets/chaquopy/" | head -n 40
+          unzip -l "$APK" | grep -q "libpython3\.11\.so" || { echo "ERROR: libpython3.11.so missing from APK"; exit 1; }
+          unzip -l "$APK" | grep -q "assets/chaquopy/" || { echo "ERROR: assets/chaquopy/ missing from APK"; exit 1; }
+          echo "VERIFIED: Chaquopy Python 3.11 runtime is packaged in $APK"
 
       - name: Upload Debug APK Artifact
         uses: actions/upload-artifact@v4
